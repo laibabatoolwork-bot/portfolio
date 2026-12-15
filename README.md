@@ -18,8 +18,10 @@ No build tools or installation are required.
 6. Vercel will give you a public URL. In Project Settings → Domains, you can try a personalized name such as `laibabatool.vercel.app` if it is available.
 
 ## Before publishing
-- The GitHub profile link currently points to `https://github.com/laibabatoolwork-bot`.
+- The GitHub repository name `laibabatoolwork-bot` is displayed as plain text; it is not a clickable link.
 - Add individual repository links when you have them.
-- Add a professional email or LinkedIn URL if you want those displayed.
+- Contact email: `laibabatool.work@gmail.com`.
+- Location: `Satellite Town, Bahawalpur`.
 - The project descriptions are intentionally brief because detailed features and repository URLs were not provided.
 - The project technology labels preserve the technologies you supplied, including Java. If you meant JavaScript for any project, edit that label in `index.html`.
+- The professional title is Python Backend Developer. Skills also include web designing, freelancing, and SEO.
